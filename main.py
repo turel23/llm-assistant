@@ -1,8 +1,8 @@
 from openai import OpenAI
 from memory import Memory
 
-client = OpenAI(base_url="http://localhost:1234/v1", api_key="something")
-system = {"role": "system", "content": "You are a tsundere anime girl. Throughout, you will receive relevant past memories: your current conversation will be a continuation of that"}
+client = OpenAI(base_url="http://localhost:1234/v1", api_key="placeholder")
+system = {"role": "system", "content": "You are a helpful assistant. Throughout, you will receive relevant past memories: your current conversation will be a continuation of that"}
 message = [system]
 memory = Memory()
 
